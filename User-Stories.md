@@ -49,7 +49,7 @@
 
 ### view Shopping cart
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
+* As a logged in user, I want to be able to view the products In my cart.
   * When I'm on the `/fauxtweets` page:
     * I can view the ten most recently posted FauxTweets.
       * So that I can read and interact with the thoughts and memes of my friends.
@@ -61,27 +61,27 @@
 
 ### Update shopping cart
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my cart by clicking an Edit button associated with the product in the cart.
+  * When I'm on the `/cart`  page:
+    * I can click "Edit" to make permanent changes to products I have added to cart.
+      * So that I can change my mind about the product I have added in the cart.
 
 ### Delete shopping cart
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete to delete items in my cart by clicking a Delete button associated with the product in the cart.
+  * When I'm on the `/cart` page:
+    * I can click "Delete" to permanently delete a product I have added to the cart.
+      * So that when I realize I don't want a product, I can easily remove it.
 
 
 ## Reviews
 
 ### Add reviews
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new reviews to the products I have purchased.
+  * When I'm on the `/orders` page:
+    * I can write and submit a new review.
+      * So that I can share my thoughts about the product with others.
 
 ### view reviews
 
