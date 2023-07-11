@@ -1,3 +1,4 @@
 
 
-![DB Schema](https://github.com/CharlesMich/shopon-capstoneproject/assets/117926246/2d4f062a-09fe-4d4f-bc0d-06dced68366f)
+
+![shopon-dbschema](https://github.com/CharlesMich/shopon-capstoneproject/assets/117926246/5aa57364-1831-46ec-99b8-be00e92bf108)
