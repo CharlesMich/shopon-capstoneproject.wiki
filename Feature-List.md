@@ -1,7 +1,7 @@
 MVP Feature List
 Shop, a E-commerce site, is a website for users to browse and buy products.
 
-1. New account creation, log in, log out, and guest/demo login
+New account creation, log in, log out, and guest/demo login
 Users can sign up, log in, and log out.
 Users can use a demo login to try the site.
 Users can't use any features without logging in
@@ -33,7 +33,6 @@ Logged in users can see all catagories
 Logged is users can edit or delete categories if there are no products in it.
 
 Bonus Features
-7. AWS Implementation
 Sellers can upload images of their products
 Search products
 create profiles and make public
